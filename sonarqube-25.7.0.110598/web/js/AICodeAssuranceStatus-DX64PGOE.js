@@ -1,0 +1,3 @@
+/*! licenses: /vendor.LICENSE.txt */
+import{j as e,t as r,M as t}from"./echoes-7tqJju68.js";import{A as s,a as _}from"./AIAssuredIcon-DDSvVKHR.js";const c={[s.AI_CODE_ASSURED_ON]:"projects.ai_code_assurance_on.description",[s.AI_CODE_ASSURED_OFF]:"projects.ai_code_assurance_off.description",[s.AI_CODE_ASSURED_PASS]:"projects.ai_code_assurance_pass.description",[s.AI_CODE_ASSURED_FAIL]:"projects.ai_code_assurance_fail.description"};function A({aiCodeAssuranceStatus:a,...o}){return a===s.NONE?null:e.jsxs(r,{...o,"data-component":"ai-code-assurance-status",children:[e.jsx(_,{className:"sw-mr-1",variant:a}),e.jsx(t,{id:c[a]})]})}export{A};
+//# sourceMappingURL=AICodeAssuranceStatus-DX64PGOE.js.map
